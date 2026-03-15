@@ -1,0 +1,23 @@
+.seat-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 50px);
+  gap: 10px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.seat {
+  padding: 10px;
+  border: 1px solid #444;
+  background-color: lightgray;
+  cursor: pointer;
+}
+
+.seat.selected {
+  background-color: green;
+  color: white;
+}
+
+.seat:hover {
+  background-color: #ddd;
+}
